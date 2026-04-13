@@ -1,0 +1,94 @@
+{
+  "transcripts": [
+    {
+      "confidence": -38.52666091918945,
+      "words": [
+        {
+          "word": "\u0625\u0650\u0646\u0651\u064e",
+          "start_time": 2.8,
+          "duration": 0.34
+        },
+        {
+          "word": "\u0631\u064e\u0628\u0651\u064e\u0647\u064f\u0645",
+          "start_time": 3.48,
+          "duration": 1.62
+        },
+        {
+          "word": "\u0628\u0650\u0647\u0650\u0645\u0652",
+          "start_time": 5.12,
+          "duration": 0.44
+        },
+        {
+          "word": "\u064a\u064e\u0648\u0652\u0645\u064e\u0626\u0650\u0630\u064d",
+          "start_time": 5.8,
+          "duration": 1.1
+        },
+        {
+          "word": "\u0644\u0651\u064e\u062e\u064e\u0628\u0650\u064a\u0631\u064c\u06e2",
+          "start_time": 6.92,
+          "duration": 1.1
+        }
+      ]
+    },
+    {
+      "confidence": -47.93849563598633,
+      "words": [
+        {
+          "word": "\u0625\u0650\u0646\u0651\u064e\u0627",
+          "start_time": 2.8,
+          "duration": 0.24
+        },
+        {
+          "word": "\u0631\u064e\u0628\u0651\u064e\u0647\u064f\u0645",
+          "start_time": 3.1,
+          "duration": 1.7
+        },
+        {
+          "word": "\u0628\u0650\u0647\u0650\u0645\u0652",
+          "start_time": 4.84,
+          "duration": 0.64
+        },
+        {
+          "word": "\u064a\u064e\u0648\u0652\u0645\u064e\u0626\u0650\u0630\u064d",
+          "start_time": 5.54,
+          "duration": 1.26
+        },
+        {
+          "word": "\u0644\u0651\u064e\u062e\u064e\u0628\u0650\u064a\u0631\u064c\u06e2",
+          "start_time": 6.86,
+          "duration": 1.16
+        }
+      ]
+    },
+    {
+      "confidence": -49.540626525878906,
+      "words": [
+        {
+          "word": "\u0625\u0650\u0646\u0651\u064e",
+          "start_time": 2.8,
+          "duration": 0.34
+        },
+        {
+          "word": "\u0631\u064e\u0628\u0651\u064e\u0647\u064f\u0645",
+          "start_time": 3.48,
+          "duration": 1.62
+        },
+        {
+          "word": "\u0628\u0650\u0647\u0650\u0645\u0652",
+          "start_time": 5.12,
+          "duration": 0.44
+        },
+        {
+          "word": "\u064a\u064e\u0648\u0652\u0645\u064e\u0626\u0650\u0630\u064d",
+          "start_time": 5.8,
+          "duration": 1.1
+        },
+        {
+          "word": "\u0644\u064e\u062e\u064e\u0628\u0650\u064a\u0631\u064c\u06e2",
+          "start_time": 7.14,
+          "duration": 0.88
+        }
+      ]
+    }
+  ]
+}

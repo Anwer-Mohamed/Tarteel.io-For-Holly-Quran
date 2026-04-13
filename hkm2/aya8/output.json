@@ -1,0 +1,169 @@
+{
+  "transcripts": [
+    {
+      "confidence": -73.53722381591797,
+      "words": [
+        {
+          "word": "\u0625\u0650\u0646\u0651\u064e\u0627\u0653",
+          "start_time": 1.16,
+          "duration": 1.26
+        },
+        {
+          "word": "\u0623\u064e\u0646\u0632\u064e\u0644\u0652\u0646\u064e\u0627\u0653",
+          "start_time": 2.46,
+          "duration": 2.32
+        },
+        {
+          "word": "\u0625\u0650\u0644\u064e\u064a\u0652\u0643\u064e",
+          "start_time": 4.82,
+          "duration": 0.78
+        },
+        {
+          "word": "\u0671\u0644\u0652\u0643\u0650\u062a\u064e\u0670\u0628\u064e",
+          "start_time": 5.64,
+          "duration": 1.14
+        },
+        {
+          "word": "\u0628\u0650\u0671\u0644\u0652\u062d\u064e\u0642\u0651\u0650",
+          "start_time": 6.84,
+          "duration": 1.62
+        },
+        {
+          "word": "\u0641\u064e\u0671\u0639\u0652\u0628\u064f\u062f\u0650",
+          "start_time": 8.56,
+          "duration": 0.92
+        },
+        {
+          "word": "\u0671\u0644\u0644\u0651\u064e\u0647\u064e",
+          "start_time": 9.5,
+          "duration": 0.72
+        },
+        {
+          "word": "\u0645\u064f\u062e\u0652\u0644\u0650\u0635\u064b\u0627",
+          "start_time": 10.24,
+          "duration": 1.12
+        },
+        {
+          "word": "\u0644\u0651\u064e\u0647\u064f",
+          "start_time": 11.38,
+          "duration": 0.56
+        },
+        {
+          "word": "\u0671\u0644\u062f\u0651\u0650\u064a\u0646\u064e",
+          "start_time": 11.96,
+          "duration": 2.84
+        }
+      ]
+    },
+    {
+      "confidence": -83.01679992675781,
+      "words": [
+        {
+          "word": "\u0625\u0650\u0646\u0651\u064e\u0627\u0653",
+          "start_time": 1.16,
+          "duration": 1.26
+        },
+        {
+          "word": "\u0623\u064e\u0646\u0632\u064e\u0644\u0652\u0646\u064e\u0627\u0653",
+          "start_time": 2.46,
+          "duration": 2.32
+        },
+        {
+          "word": "\u0625\u0650\u0644\u064e\u064a\u0652\u0643\u064e",
+          "start_time": 4.82,
+          "duration": 0.78
+        },
+        {
+          "word": "\u0671\u0644\u0652\u0643\u0650\u062a\u064e\u0670\u0628\u064e",
+          "start_time": 5.64,
+          "duration": 1.14
+        },
+        {
+          "word": "\u0628\u0650\u0671\u0644\u0652\u062d\u064e\u0642\u0651\u0650",
+          "start_time": 6.84,
+          "duration": 1.62
+        },
+        {
+          "word": "\u0641\u064e\u0671\u0639\u0652\u0628\u064f\u062f\u0650",
+          "start_time": 8.56,
+          "duration": 1.18
+        },
+        {
+          "word": "\u0644\u064e\u0647\u064e\u0627",
+          "start_time": 9.76,
+          "duration": 0.46
+        },
+        {
+          "word": "\u0645\u064f\u062e\u0652\u0644\u0650\u0635\u064b\u0627",
+          "start_time": 10.24,
+          "duration": 1.02
+        },
+        {
+          "word": "\u0644\u0651\u064e\u0647\u064f",
+          "start_time": 11.32,
+          "duration": 0.38
+        },
+        {
+          "word": "\u0671\u0644\u062f\u0651\u0650\u064a\u0646\u064e",
+          "start_time": 11.74,
+          "duration": 3.06
+        }
+      ]
+    },
+    {
+      "confidence": -86.906494140625,
+      "words": [
+        {
+          "word": "\u0625\u0650\u0646\u0651\u064e\u0627\u0653",
+          "start_time": 1.16,
+          "duration": 1.26
+        },
+        {
+          "word": "\u0623\u064e\u0646\u0632\u064e\u0644\u0652\u0646\u064e\u0627\u0653",
+          "start_time": 2.46,
+          "duration": 2.32
+        },
+        {
+          "word": "\u0625\u0650\u0644\u064e\u064a\u0652\u0643\u064e",
+          "start_time": 4.82,
+          "duration": 0.78
+        },
+        {
+          "word": "\u0671\u0644\u0652\u0643\u0650\u062a\u064e\u0670\u0628\u064e",
+          "start_time": 5.64,
+          "duration": 1.14
+        },
+        {
+          "word": "\u0628\u0650\u0671\u0644\u0652\u062d\u064e\u0642\u0651\u0650",
+          "start_time": 6.84,
+          "duration": 1.62
+        },
+        {
+          "word": "\u0641\u064e\u0671\u0639\u0652\u0628\u064f\u062f\u0650",
+          "start_time": 8.56,
+          "duration": 0.96
+        },
+        {
+          "word": "\u0625\u0650\u0644\u064e\u0670\u0647\u064e",
+          "start_time": 9.54,
+          "duration": 0.68
+        },
+        {
+          "word": "\u0645\u064f\u062e\u0652\u0644\u0650\u0635\u064b\u0627",
+          "start_time": 10.24,
+          "duration": 1.02
+        },
+        {
+          "word": "\u0644\u0651\u064e\u0647\u064f",
+          "start_time": 11.32,
+          "duration": 0.38
+        },
+        {
+          "word": "\u0671\u0644\u062f\u0651\u0650\u064a\u0646\u064e",
+          "start_time": 11.74,
+          "duration": 3.06
+        }
+      ]
+    }
+  ]
+}
